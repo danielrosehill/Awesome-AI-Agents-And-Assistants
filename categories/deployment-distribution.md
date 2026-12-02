@@ -24,6 +24,12 @@ Platform for finding and sharing AI agents.
 
 Collection of AI agents for market analysis and trading.
 
+### [The AI Agent Market](https://theaiagentmarket.com/)
+
+[![Open/View Site](https://img.shields.io/badge/Open/View%20Site-blue?style=flat-square&logo=link)](https://theaiagentmarket.com/)
+
+Free directory of AI agents with vendor-published pricing and a compare view.
+
 ## Open Source & Self Hostable
 
 Open source platforms that can be self-hosted.
