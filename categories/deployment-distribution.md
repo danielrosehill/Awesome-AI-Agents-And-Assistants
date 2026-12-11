@@ -46,6 +46,12 @@ Open-source platform for building conversational AI agents.
 
 Build and deploy AI Agents on Cloudflare.
 
+### [Agent Barn](https://github.com/aai-labs/agent-barn)
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/aai-labs/agent-barn)
+
+Open-source control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub and Confluence, and the agent runtimes run on your own Kubernetes cluster.
+
 ## SaaS
 
 Software-as-a-Service platforms for AI agents.
@@ -107,3 +113,4 @@ Enterprise AI platform for retail automation and personalization.
 [![GitHub Repo](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/eumemic/ai-legion)
 
 Platform for orchestrating multiple AI agents.
+
