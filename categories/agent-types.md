@@ -42,6 +42,12 @@ Natural language interface for computers.
 
 Control any computer using LLMs.
 
+### [Praxi-Bot](https://github.com/emreocell/Praxi-Bot)
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/emreocell/Praxi-Bot)
+
+Local-first AI agent platform built with Rust and Tauri. Runs AI agents on your own machine that can operate desktop apps, the browser and files, with approval before actions that change something.
+
 ## Voice Agents
 
 Agents that interact through voice and speech interfaces.
