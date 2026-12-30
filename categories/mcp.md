@@ -69,6 +69,10 @@ Comprehensive documentation on MCP and its implementation.
 
 Detailed specification of the Model Context Protocol standard.
 
+### [Altworthy MCP client examples](https://github.com/robertkeus/altworthy-mcp)
+
+Client configurations for a hosted MCP server, with sample prompts to find alternatives to Big Tech apps and verify ownership against dated sources.
+
 ### [MCP Agent Patterns](https://github.com/lastmile-ai/aiconfig/tree/main/cookbooks/MCP-Agent)
 
 Collection of design patterns for building agents with MCP.
