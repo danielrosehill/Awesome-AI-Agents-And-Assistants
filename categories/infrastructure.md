@@ -52,6 +52,12 @@ Protocols for extending AI agent capabilities through standardized context shari
 
 Protocol for extending AI agent capabilities through standardized context sharing.
 
+### [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/neomundi-io/neomundi-measurement-mcp)
+
+Gives MCP clients access to the measurement API and validates the returned records.
+
 ## RAG Applications
 
 Retrieval-Augmented Generation applications and frameworks.
