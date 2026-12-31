@@ -42,6 +42,12 @@ Learn to build your Second Brain AI assistant with LLMs, agents, RAG, fine-tunin
 
 Showcase of generative AI applications and agents.
 
+### [Checking agent booking confirmations](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations)
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-black?style=flat-square&logo=github)](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations)
+
+Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay.
+
 ## Demo and Starter Repos
 
 Sample projects and starter templates for building AI agents.
